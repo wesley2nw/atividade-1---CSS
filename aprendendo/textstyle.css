@@ -1,0 +1,18 @@
+#paragrafo {
+    color: red;
+    font-size: 32px ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold ;
+    font-style: italic;
+    text-align: center;
+    text-align: justify;
+}
+
+a{font-family: Arial, Helvetica, sans-serif;
+    font-size: 27px;
+    color: black;
+    text-decoration: none;
+
+}
+
+
